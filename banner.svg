@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#07111f"/>
+      <stop offset="100%" style="stop-color:#0f1f38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#38bdf8"/>
+      <stop offset="100%" style="stop-color:#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(56,189,248,0.15)"/>
+      <stop offset="100%" style="stop-color:rgba(56,189,248,0.03)"/>
+    </linearGradient>
+    <linearGradient id="card2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(139,92,246,0.15)"/>
+      <stop offset="100%" style="stop-color:rgba(139,92,246,0.03)"/>
+    </linearGradient>
+    <linearGradient id="card3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(34,197,94,0.15)"/>
+      <stop offset="100%" style="stop-color:rgba(34,197,94,0.03)"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="340" fill="url(#bg)"/>
+
+  <!-- Subtle grid lines -->
+  <line x1="0" y1="85" x2="1200" y2="85" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+  <line x1="0" y1="170" x2="1200" y2="170" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+  <line x1="0" y1="255" x2="1200" y2="255" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+  <line x1="300" y1="0" x2="300" y2="340" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+  <line x1="600" y1="0" x2="600" y2="340" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+  <line x1="900" y1="0" x2="900" y2="340" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+
+  <!-- Glow orbs -->
+  <circle cx="120" cy="80" r="120" fill="#38bdf8" fill-opacity="0.06"/>
+  <circle cx="1080" cy="260" r="140" fill="#8b5cf6" fill-opacity="0.07"/>
+
+  <!-- Accent top bar -->
+  <rect x="0" y="0" width="1200" height="3" fill="url(#accent)"/>
+
+  <!-- Left section: icon + title -->
+  <rect x="48" y="60" width="56" height="56" rx="16" fill="url(#card1)" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1"/>
+  <!-- Server icon -->
+  <rect x="62" y="76" width="28" height="6" rx="2" fill="#38bdf8" fill-opacity="0.9"/>
+  <rect x="62" y="86" width="28" height="6" rx="2" fill="#38bdf8" fill-opacity="0.6"/>
+  <rect x="62" y="96" width="28" height="6" rx="2" fill="#38bdf8" fill-opacity="0.3"/>
+  <circle cx="84" cy="79" r="2" fill="#22c55e"/>
+  <circle cx="84" cy="89" r="2" fill="#22c55e" fill-opacity="0.5"/>
+
+  <!-- Title -->
+  <text x="122" y="93" font-family="'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" fill="#e5eefb" letter-spacing="-0.5">Local LLM API Wrapper</text>
+  <rect x="122" y="100" width="320" height="2" rx="1" fill="url(#accent)" opacity="0.7"/>
+
+  <!-- Subtitle -->
+  <text x="122" y="126" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#94a3b8" letter-spacing="0.2">FastAPI · Ollama · Mistral · Python — runs 100% on your machine</text>
+
+  <!-- Badge row -->
+  <rect x="122" y="148" width="90" height="24" rx="12" fill="#22c55e" fill-opacity="0.15" stroke="#22c55e" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="167" y="164" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#86efac" text-anchor="middle">✓ Working</text>
+
+  <rect x="222" y="148" width="80" height="24" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="262" y="164" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#7dd3fc" text-anchor="middle">Python 3.14</text>
+
+  <rect x="312" y="148" width="80" height="24" rx="12" fill="#8b5cf6" fill-opacity="0.12" stroke="#8b5cf6" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="352" y="164" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#c4b5fd" text-anchor="middle">FastAPI</text>
+
+  <rect x="402" y="148" width="80" height="24" rx="12" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="442" y="164" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#fcd34d" text-anchor="middle">Ollama</text>
+
+  <!-- Divider -->
+  <line x1="560" y1="50" x2="560" y2="290" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+
+  <!-- Right section: 3 endpoint cards -->
+  <!-- Card: /health -->
+  <rect x="590" y="50" width="180" height="80" rx="14" fill="url(#card3)" stroke="#22c55e" stroke-opacity="0.2" stroke-width="1"/>
+  <rect x="604" y="65" width="36" height="18" rx="4" fill="#22c55e" fill-opacity="0.2"/>
+  <text x="622" y="78" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#86efac" text-anchor="middle">GET</text>
+  <text x="650" y="78" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#e5eefb">/health</text>
+  <text x="604" y="100" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94a3b8">Server liveness check</text>
+  <text x="604" y="118" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94a3b8">No auth required</text>
+
+  <!-- Card: /chat -->
+  <rect x="590" y="145" width="180" height="80" rx="14" fill="url(#card1)" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1"/>
+  <rect x="604" y="160" width="40" height="18" rx="4" fill="#38bdf8" fill-opacity="0.2"/>
+  <text x="624" y="173" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#7dd3fc" text-anchor="middle">POST</text>
+  <text x="654" y="173" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#e5eefb">/chat</text>
+  <text x="604" y="195" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94a3b8">Send prompt, get response</text>
+  <text x="604" y="213" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94a3b8">🔒 API key required</text>
+
+  <!-- Card: /summarize -->
+  <rect x="590" y="240" width="180" height="80" rx="14" fill="url(#card2)" stroke="#8b5cf6" stroke-opacity="0.2" stroke-width="1"/>
+  <rect x="604" y="255" width="40" height="18" rx="4" fill="#8b5cf6" fill-opacity="0.2"/>
+  <text x="624" y="268" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#c4b5fd" text-anchor="middle">POST</text>
+  <text x="654" y="268" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#e5eefb">/summarize</text>
+  <text x="604" y="290" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94a3b8">Condense long text</text>
+  <text x="604" y="308" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94a3b8">🔒 API key required</text>
+
+  <!-- Arrow connectors between cards -->
+  <line x1="680" y1="130" x2="680" y2="145" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="680" y1="225" x2="680" y2="240" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- Far right: flow diagram -->
+  <line x1="810" y1="50" x2="810" y2="320" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+
+  <text x="840" y="72" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#94a3b8" letter-spacing="1">REQUEST FLOW</text>
+
+  <!-- Flow nodes -->
+  <rect x="830" y="84" width="110" height="32" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="885" y="105" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#7dd3fc" text-anchor="middle">Client</text>
+
+  <line x1="885" y1="116" x2="885" y2="134" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="880,132 890,132 885,140" fill="#38bdf8" fill-opacity="0.5"/>
+
+  <rect x="830" y="140" width="110" height="32" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="885" y="161" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">FastAPI</text>
+
+  <line x1="885" y1="172" x2="885" y2="190" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="880,188 890,188 885,196" fill="#8b5cf6" fill-opacity="0.5"/>
+
+  <rect x="830" y="196" width="110" height="32" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="885" y="217" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#fcd34d" text-anchor="middle">Ollama</text>
+
+  <line x1="885" y1="228" x2="885" y2="246" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="880,244 890,244 885,252" fill="#f59e0b" fill-opacity="0.5"/>
+
+  <rect x="830" y="252" width="110" height="32" rx="8" fill="#1e293b" stroke="#22c55e" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="885" y="273" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#86efac" text-anchor="middle">Mistral 7B</text>
+
+  <!-- Latency stat -->
+  <rect x="960" y="84" width="196" height="200" rx="16" fill="#1e293b" fill-opacity="0.6" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  <text x="1058" y="114" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#64748b" text-anchor="middle" letter-spacing="1">DEMO RESULTS</text>
+
+  <text x="1058" y="155" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#38bdf8" text-anchor="middle" filter="url(#glow)">200</text>
+  <text x="1058" y="172" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">HTTP status</text>
+
+  <line x1="976" y1="188" x2="1140" y2="188" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+  <text x="1058" y="215" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#8b5cf6" text-anchor="middle">36s</text>
+  <text x="1058" y="232" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">summarize latency</text>
+
+  <line x1="976" y1="248" x2="1140" y2="248" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+  <text x="1058" y="272" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#22c55e" text-anchor="middle">Local · Private</text>
+  <text x="1058" y="288" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">no cloud, no cost</text>
+
+  <!-- Bottom strip -->
+  <rect x="0" y="317" width="1200" height="23" fill="#07111f" fill-opacity="0.6"/>
+  <text x="48" y="333" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#475569">Built by niazi  ·  github.com/niazi</text>
+  <text x="1152" y="333" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#475569" text-anchor="end">Python · FastAPI · Ollama · Mistral</text>
+</svg>
